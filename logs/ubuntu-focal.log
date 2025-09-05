@@ -1,0 +1,52 @@
+Checking and installing necessary system packages...
+Rocky Linux 8 - AppS     [===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - AppS  0% [                    ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - AppS  0% [                    ] 306 kB/s |  95 kB     01:02 ETARocky Linux 8 - AppS  7% [=-                  ] 571 kB/s | 1.5 MB     00:30 ETARocky Linux 8 - AppS 12% [==-                 ] 725 kB/s | 2.4 MB     00:23 ETARocky Linux 8 - AppS 22% [====                ] 1.1 MB/s | 4.5 MB     00:14 ETARocky Linux 8 - AppS 30% [======              ] 1.3 MB/s | 6.1 MB     00:10 ETARocky Linux 8 - AppS 38% [=======-            ] 1.6 MB/s | 7.7 MB     00:07 ETARocky Linux 8 - AppS 45% [=========           ] 1.7 MB/s | 9.1 MB     00:06 ETARocky Linux 8 - AppS 53% [==========-         ] 2.0 MB/s |  11 MB     00:04 ETARocky Linux 8 - AppS 59% [===========-        ] 2.1 MB/s |  12 MB     00:03 ETARocky Linux 8 - AppS 65% [=============       ] 2.2 MB/s |  13 MB     00:03 ETARocky Linux 8 - AppS 70% [==============      ] 2.3 MB/s |  14 MB     00:02 ETARocky Linux 8 - AppS 74% [==============-     ] 2.3 MB/s |  15 MB     00:02 ETARocky Linux 8 - AppS 78% [===============-    ] 2.3 MB/s |  16 MB     00:01 ETARocky Linux 8 - AppS 82% [================-   ] 2.3 MB/s |  16 MB     00:01 ETARocky Linux 8 - AppS 86% [=================   ] 2.3 MB/s |  17 MB     00:01 ETARocky Linux 8 - AppS 91% [==================  ] 2.4 MB/s |  18 MB     00:00 ETARocky Linux 8 - AppS 95% [=================== ] 2.4 MB/s |  19 MB     00:00 ETARocky Linux 8 - AppS 99% [===================-] 2.4 MB/s |  20 MB     00:00 ETARocky Linux 8 - AppStream                       3.3 MB/s |  20 MB     00:05    
+Rocky Linux 8 - Base     [===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - Base     [   ===              ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - Base  1% [                    ] 1.4 MB/s | 419 kB     00:23 ETARocky Linux 8 - Base  5% [=                   ] 1.6 MB/s | 1.9 MB     00:19 ETARocky Linux 8 - Base 10% [==                  ] 1.8 MB/s | 3.3 MB     00:16 ETARocky Linux 8 - Base 14% [==-                 ] 1.9 MB/s | 4.6 MB     00:14 ETARocky Linux 8 - Base 18% [===-                ] 2.1 MB/s | 6.0 MB     00:12 ETARocky Linux 8 - Base 23% [====-               ] 2.3 MB/s | 7.5 MB     00:10 ETARocky Linux 8 - Base 28% [=====-              ] 2.4 MB/s | 9.0 MB     00:09 ETARocky Linux 8 - Base 32% [======              ] 2.6 MB/s |  10 MB     00:08 ETARocky Linux 8 - Base 36% [=======             ] 2.7 MB/s |  12 MB     00:07 ETARocky Linux 8 - Base 41% [========            ] 2.8 MB/s |  13 MB     00:06 ETARocky Linux 8 - Base 46% [=========           ] 2.9 MB/s |  15 MB     00:05 ETARocky Linux 8 - Base 50% [==========          ] 3.1 MB/s |  16 MB     00:05 ETARocky Linux 8 - Base 55% [===========         ] 3.2 MB/s |  18 MB     00:04 ETARocky Linux 8 - Base 59% [===========-        ] 3.3 MB/s |  19 MB     00:03 ETARocky Linux 8 - Base 64% [============-       ] 3.4 MB/s |  21 MB     00:03 ETARocky Linux 8 - Base 68% [=============-      ] 3.4 MB/s |  22 MB     00:02 ETARocky Linux 8 - Base 73% [==============-     ] 3.5 MB/s |  23 MB     00:02 ETARocky Linux 8 - Base 76% [===============     ] 3.5 MB/s |  25 MB     00:02 ETARocky Linux 8 - Base 80% [================    ] 3.6 MB/s |  26 MB     00:01 ETARocky Linux 8 - Base 84% [================-   ] 3.6 MB/s |  27 MB     00:01 ETARocky Linux 8 - Base 87% [=================   ] 3.6 MB/s |  28 MB     00:01 ETARocky Linux 8 - Base 91% [==================  ] 3.6 MB/s |  29 MB     00:00 ETARocky Linux 8 - Base 94% [==================- ] 3.6 MB/s |  30 MB     00:00 ETARocky Linux 8 - Base 98% [===================-] 3.6 MB/s |  32 MB     00:00 ETARocky Linux 8 - BaseOS                          4.1 MB/s |  32 MB     00:07    
+Rocky Linux 8 - Extr     [      ===           ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - Extr 31% [======              ] 3.1 kB/s | 1.0 kB     00:00 ETARocky Linux 8 - Extr  0% [                    ] 3.1 kB/s |   0  B     00:01 ETARocky Linux 8 - Extras                           21 kB/s |  15 kB     00:00    
+Dependencies resolved.
+================================================================================
+ Package      Architecture   Version                       Repository      Size
+================================================================================
+Installing:
+ [1m[32msudo        (B[m x86_64         1.9.5p2-1.el8_10.2            baseos         1.0 M
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 1.0 M
+Installed size: 4.1 M
+Downloading Packages:
+Rocky Linux 8 - Base  0% [                    ] 3.1 kB/s |   0  B     00:01 ETAsudo-1.9.5p2-1.el8_1  0% [                    ] ---  B/s |   0  B     --:-- ETAsudo-1.9.5p2-1.el8_1 31% [======              ] 1.1 MB/s | 337 kB     00:00 ETAsudo-1.9.5p2-1.el8_1 91% [==================  ] 1.2 MB/s | 978 kB     00:00 ETAsudo-1.9.5p2-1.el8_10.2.x86_64.rpm              1.6 MB/s | 1.0 MB     00:00    
+--------------------------------------------------------------------------------
+Total                                           1.2 MB/s | 1.0 MB     00:00     
+Rocky Linux 8 - Base     [         ===        ] ---  B/s |   0  B     --:-- ETARocky Linux 8 - BaseOS                          1.6 MB/s | 1.6 kB     00:00    
+Importing GPG key 0x6D745A60:
+ Userid     : "Release Engineering <infrastructure@rockylinux.org>"
+ Fingerprint: 7051 C470 A929 F454 CEBE 37B7 15AF 5DAC 6D74 5A60
+ From       : /etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+Key imported successfully
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : sudo-1.9.5p2-1.el8_10.2.x [                          ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=                         ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [==                        ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [===                       ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [====                      ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=====                     ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [======                    ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=======                   ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [========                  ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=========                 ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [==========                ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [===========               ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [============              ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=============             ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [==============            ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [===============           ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [================          ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=================         ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [==================        ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [===================       ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [====================      ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=====================     ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [======================    ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [=======================   ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [========================  ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x [========================= ] 1/1  Installing       : sudo-1.9.5p2-1.el8_10.2.x86_64                         1/1 
+  Running scriptlet: sudo-1.9.5p2-1.el8_10.2.x86_64                         1/1 
+  Verifying        : sudo-1.9.5p2-1.el8_10.2.x86_64                         1/1 
+
+Installed:
+  sudo-1.9.5p2-1.el8_10.2.x86_64                                                
+
+Complete!
+Getting download information...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  6 1317k    6 81911    0     0   352k      0  0:00:03 --:--:--  0:00:03  353k100 1317k  100 1317k    0     0  1806k      0 --:--:-- --:--:-- --:--:-- 1809k
+Downloading Python 3.9.23...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0 25.9M    0  224k    0     0   539k      0  0:00:49 --:--:--  0:00:49  539k 10 25.9M   10 2745k    0     0  1933k      0  0:00:13  0:00:01  0:00:12 2511k 19 25.9M   19 5266k    0     0  2177k      0  0:00:12  0:00:02  0:00:10 2518k 29 25.9M   29 7816k    0     0  2288k      0  0:00:11  0:00:03  0:00:08 2530k 45 25.9M   45 11.7M    0     0  2707k      0  0:00:09  0:00:04  0:00:05 2930k 64 25.9M   64 16.6M    0     0  3130k      0  0:00:08  0:00:05  0:00:03 3345k 81 25.9M   81 21.0M    0     0  3362k      0  0:00:07  0:00:06  0:00:01 3768k 95 25.9M   95 24.9M    0     0  3437k      0  0:00:07  0:00:07 --:--:-- 4046k100 25.9M  100 25.9M    0     0  3446k      0  0:00:07  0:00:07 --:--:-- 4367k
+installing Python 3.9.23...
+Python 3.9.23

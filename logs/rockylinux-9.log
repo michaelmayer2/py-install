@@ -1,0 +1,59 @@
+Checking and installing necessary system packages...
+Rocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Base     [   ===              ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Base 28% [=====-              ] 2.2 MB/s | 680 kB     00:00 ETARocky Linux 9 - Base 86% [=================   ] 2.3 MB/s | 2.0 MB     00:00 ETARocky Linux 9 - BaseOS                          1.9 MB/s | 2.5 MB     00:01    
+Rocky Linux 9 - AppS     [      ===           ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppS     [         ===        ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppS     [            ===     ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppS  8% [=-                  ] 2.5 MB/s | 770 kB     00:03 ETARocky Linux 9 - AppS 23% [====-               ] 2.6 MB/s | 2.0 MB     00:02 ETARocky Linux 9 - AppS 42% [========            ] 2.8 MB/s | 3.8 MB     00:01 ETARocky Linux 9 - AppS 62% [============-       ] 3.0 MB/s | 5.6 MB     00:01 ETARocky Linux 9 - AppS 80% [================    ] 3.2 MB/s | 7.6 MB     00:00 ETARocky Linux 9 - AppS 96% [=================== ] 3.3 MB/s | 9.2 MB     00:00 ETARocky Linux 9 - AppStream                       3.8 MB/s | 9.5 MB     00:02    
+Rocky Linux 9 - Extr     [               ===  ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extr100% [====================] 7.3 kB/s | 4.1 kB     00:00 ETARocky Linux 9 - Extras                           21 kB/s |  17 kB     00:00    
+Dependencies resolved.
+================================================================================
+ Package      Architecture   Version                       Repository      Size
+================================================================================
+Installing:
+ [1m[32msudo        (B[m x86_64         1.9.5p2-10.el9_6.1            baseos         1.0 M
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 1.0 M
+Installed size: 4.0 M
+Downloading Packages:
+Rocky Linux 9 - Base  0% [                    ] 7.3 kB/s |   0  B     00:00 ETAsudo-1.9.5p2-10.el9_  0% [                    ] ---  B/s |   0  B     --:-- ETAsudo-1.9.5p2-10.el9_ 33% [======-             ] 1.1 MB/s | 352 kB     00:00 ETAsudo-1.9.5p2-10.el9_6.1.x86_64.rpm              2.3 MB/s | 1.0 MB     00:00    
+--------------------------------------------------------------------------------
+Total                                           1.4 MB/s | 1.0 MB     00:00     
+Rocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                          1.7 MB/s | 1.7 kB     00:00    
+Importing GPG key 0x350D275D:
+ Userid     : "Rocky Enterprise Software Foundation - Release key 2022 <releng@rockylinux.org>"
+ Fingerprint: 21CB 256A E16F C54C 6E65 2949 702D 426D 350D 275D
+ From       : /etc/pki/rpm-gpg/RPM-GPG-KEY-Rocky-9
+Key imported successfully
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : sudo-1.9.5p2-10.el9_6.1.x [                          ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=                         ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [==                        ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [===                       ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [====                      ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=====                     ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [======                    ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=======                   ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [========                  ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=========                 ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [==========                ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [===========               ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [============              ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=============             ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [==============            ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [===============           ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [================          ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=================         ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [==================        ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [===================       ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [====================      ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=====================     ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [======================    ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [=======================   ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [========================  ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x [========================= ] 1/1  Installing       : sudo-1.9.5p2-10.el9_6.1.x86_64                         1/1 
+  Running scriptlet: sudo-1.9.5p2-10.el9_6.1.x86_64                         1/1 
+  Verifying        : sudo-1.9.5p2-10.el9_6.1.x86_64                         1/1 
+
+Installed:
+  sudo-1.9.5p2-10.el9_6.1.x86_64                                                
+
+Complete!
+Last metadata expiration check: 0:00:03 ago on Fri Sep  5 11:18:50 2025.
+Error: 
+ Problem: problem with installed package curl-minimal-7.76.1-26.el9_3.2.0.1.x86_64
+  - package curl-minimal-7.76.1-26.el9_3.2.0.1.x86_64 from @System conflicts with curl provided by curl-7.76.1-31.el9_6.1.x86_64 from baseos
+  - package curl-minimal-7.76.1-31.el9_6.1.x86_64 from baseos conflicts with curl provided by curl-7.76.1-31.el9_6.1.x86_64 from baseos
+  - conflicting requests
+(try to add '--allowerasing' to command line to replace conflicting packages or '--skip-broken' to skip uninstallable packages or '--nobest' to use not only best candidate packages)
+Getting download information...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 96 1317k   96 1275k    0     0  2128k      0 --:--:-- --:--:-- --:--:-- 2135k100 1317k  100 1317k    0     0  2176k      0 --:--:-- --:--:-- --:--:-- 2184k
+Downloading Python 3.9.23...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  2 25.9M    2  537k    0     0   592k      0  0:00:44 --:--:--  0:00:44  592k 21 25.9M   21 5694k    0     0  2984k      0  0:00:08  0:00:01  0:00:07 5156k 38 25.9M   38  9.9M    0     0  3513k      0  0:00:07  0:00:02  0:00:05 4841k 49 25.9M   49 12.8M    0     0  3358k      0  0:00:07  0:00:03  0:00:04 4197k 59 25.9M   59 15.4M    0     0  3173k      0  0:00:08  0:00:04  0:00:04 3750k 64 25.9M   64 16.6M    0     0  2853k      0  0:00:09  0:00:05  0:00:04 3259k 67 25.9M   67 17.4M    0     0  2583k      0  0:00:10  0:00:06  0:00:04 2431k 69 25.9M   69 18.0M    0     0  2268k      0  0:00:11  0:00:08  0:00:03 1579k 70 25.9M   70 18.3M    0     0  2103k      0  0:00:12  0:00:08  0:00:04 1122k 71 25.9M   71 18.5M    0     0  1912k      0  0:00:13  0:00:09  0:00:04  640k 73 25.9M   73 18.9M    0     0  1780k      0  0:00:14  0:00:10  0:00:04  482k 74 25.9M   74 19.3M    0     0  1630k      0  0:00:16  0:00:12  0:00:04  370k 75 25.9M   75 19.6M    0     0  1556k      0  0:00:17  0:00:12  0:00:05  330k 77 25.9M   77 20.0M    0     0  1477k      0  0:00:17  0:00:13  0:00:04  362k 79 25.9M   79 20.5M    0     0  1413k      0  0:00:18  0:00:14  0:00:04  423k 80 25.9M   80 20.9M    0     0  1346k      0  0:00:19  0:00:15  0:00:04  398k 82 25.9M   82 21.3M    0     0  1271k      0  0:00:20  0:00:17  0:00:03  409k 83 25.9M   83 21.7M    0     0  1240k      0  0:00:21  0:00:17  0:00:04  426k 84 25.9M   84 21.9M    0     0  1188k      0  0:00:22  0:00:18  0:00:04  382k 85 25.9M   85 22.1M    0     0  1135k      0  0:00:23  0:00:19  0:00:04  316k 85 25.9M   85 22.2M    0     0  1089k      0  0:00:24  0:00:20  0:00:04  272k 86 25.9M   86 22.4M    0     0  1048k      0  0:00:25  0:00:21  0:00:04  235k 89 25.9M   89 23.1M    0     0  1033k      0  0:00:25  0:00:22  0:00:03  291k 91 25.9M   91 23.6M    0     0  1012k      0  0:00:26  0:00:23  0:00:03  348k 94 25.9M   94 24.5M    0     0  1009k      0  0:00:26  0:00:24  0:00:02  500k 98 25.9M   98 25.5M    0     0  1010k      0  0:00:26  0:00:25  0:00:01  682k100 25.9M  100 25.9M    0     0  1005k      0  0:00:26  0:00:26 --:--:--  797k
+installing Python 3.9.23...
+Python 3.9.23
